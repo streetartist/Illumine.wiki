@@ -19,4 +19,5 @@ class Main:
 ```
 
 **您需要在__init__函数中定义self.name变量**
-**main函数将在访问/<self.name>时被调用**
+
+**main函数将在访问｀/<self.name>｀时被调用**
